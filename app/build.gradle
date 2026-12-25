@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { namespace 'com.psicolor.autonoguna'; compileSdk 35
+defaultConfig { applicationId 'com.psicolor.autonoguna'; minSdk 23; targetSdk 35; versionCode 501; versionName '0.5.1' } }
+dependencies { implementation 'androidx.webkit:webkit:1.12.1' }
